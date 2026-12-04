@@ -1,0 +1,20 @@
+{
+  "name": "signxml",
+  "package": "signxml",
+  "version": "1.0.0",
+  "title": "مكتبة signxml — مكتبة signxml للغة APL للغة APL",
+  "description": "مكتبة signxml للغة APL. كلمات عربية للغة APL تلف حزمة signxml.",
+  "entry": "signxml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "signxml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "signxml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-signxml"
+}
