@@ -3,7 +3,7 @@
  "package": "signxml",
  "version": "1.0.0",
  "title": "مكتبة signxml للغة APL",
- "description": "مكتبة signxml للغة APL. كلمات عربية للغة APL تلف حزمة signxml.",
+ "description": "توقيع مستندات XML والتحقق منه بأسماء عربية: الخوارزميات والشهادات.",
  "entry": "signxml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
